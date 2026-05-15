@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Card</title>
+</head>
+
+<body>
+
+  <div>
+
+    <div>
+      <img src="11.jpg" alt="Perfume" width="300">
+    </div>
+
+    <div>
+
+      <p>PERFUME</p>
+
+      <h1>
+        Gabrielle <br>
+        Essence Eau <br>
+        De Parfum
+      </h1>
+
+      <p>
+        A floral, solar and voluptuous interpretation composed by
+        Olivier Polge, Perfumer-Creator for the House of CHANEL.
+      </p>
+
+      <div>
+        <span>$149.99</span>
+        <span>$169.99</span>
+      </div>
+
+      <button onclick="addToCart()">
+        Add to Cart
+      </button>
+
+      <p id="message" hidden>
+        ✔ Product added to cart!
+      </p>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function addToCart() {
+
+      document.getElementById("message").hidden = false;
+
+      alert("Produkt dodany do koszyka!");
+
+    }
+
+  </script>
+
+</body>
+</html>
